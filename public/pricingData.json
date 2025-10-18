@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "price": "$25",
+    "description": "Perfect for beginners who want access to essential gym facilities.",
+    "features": [
+      "Access to all gym equipment",
+      "Locker room & shower access",
+      "1 free fitness assessment",
+      "Open gym hours (6 AM - 10 PM)"
+    ],
+    "highlighted": false
+  },
+  {
+    "id": 2,
+    "name": "Standard Plan",
+    "price": "$45",
+    "description": "Ideal for regular gym-goers looking for balanced fitness support.",
+    "features": [
+      "Unlimited access to gym equipment",
+      "Free access to all group fitness classes",
+      "2 personal training sessions per month",
+      "Free nutrition consultation",
+      "Access to sauna and lounge area"
+    ],
+    "highlighted": true
+  },
+  {
+    "id": 3,
+    "name": "Premium Plan",
+    "price": "$70",
+    "description": "Best for athletes and professionals seeking personalized performance programs.",
+    "features": [
+      "24/7 gym access",
+      "Weekly personal training session",
+      "Customized workout & diet plan",
+      "Priority locker & private shower access",
+      "Exclusive members-only events"
+    ],
+    "highlighted": false
+  }
+]
